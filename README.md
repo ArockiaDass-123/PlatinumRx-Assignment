@@ -57,10 +57,4 @@ You can load and run the SQL files in DB Fiddle, SQLiteOnline, VS Code SQLite ex
 python Spreadsheets/generate_ticket_analysis.py
 ```
 
-## Submission Reminder
 
-If you plan to submit this assignment, you still need to:
-
-- Push this folder to a GitHub repository
-- Share the spreadsheet file or upload it to Google Sheets
-- Record the requested screen explanation
