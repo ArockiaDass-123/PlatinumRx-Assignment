@@ -51,7 +51,7 @@ python Python/02_Remove_Duplicates.py
 
 You can load and run the SQL files in DB Fiddle, SQLiteOnline, VS Code SQLite extensions, or with a small local SQLite script.
 
-### Regenerate the spreadsheet
+### Regenerate the spreadsheet:
 
 ```bash
 python Spreadsheets/generate_ticket_analysis.py
