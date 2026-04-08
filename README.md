@@ -14,6 +14,8 @@ This repository contains a complete reference solution for the PlatinumRx data a
   Contains solutions for all 5 clinic SQL questions.
 - `Spreadsheets/Ticket_Analysis.xlsx`
   Workbook with `ticket`, `feedbacks`, and `analysis` sheets plus formulas.
+- `Spreadsheets/generate_ticket_analysis.py`
+  Rebuilds the workbook with proper datetime cells and formulas.
 - `Python/01_Time_Converter.py`
   Converts integer minutes into a human-readable format.
 - `Python/02_Remove_Duplicates.py`
@@ -31,7 +33,7 @@ The SQL is written to run cleanly in SQLite because it is easy to verify locally
 
 The workbook demonstrates:
 
-- Pulling `ticket_created_at` into the `feedbacks` sheet using `XLOOKUP`
+- Pulling `ticket_created_at` into the `feedbacks` sheet using `INDEX` + `MATCH`
 - Checking whether a ticket was created and closed on the same day
 - Checking whether a ticket was created and closed in the same hour of the same day
 - Counting those outcomes outlet-wise with `COUNTIFS`
@@ -48,6 +50,12 @@ python Python/02_Remove_Duplicates.py
 ### SQL verification with SQLite
 
 You can load and run the SQL files in DB Fiddle, SQLiteOnline, VS Code SQLite extensions, or with a small local SQLite script.
+
+### Regenerate the spreadsheet
+
+```bash
+python Spreadsheets/generate_ticket_analysis.py
+```
 
 ## Submission Reminder
 

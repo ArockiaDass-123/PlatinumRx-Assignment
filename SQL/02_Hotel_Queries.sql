@@ -63,11 +63,11 @@ ranked_items AS (
         item_id,
         item_name,
         total_quantity,
-        ROW_NUMBER() OVER (
+        DENSE_RANK() OVER (
             PARTITION BY bill_month
             ORDER BY total_quantity DESC, item_name
         ) AS most_rank,
-        ROW_NUMBER() OVER (
+        DENSE_RANK() OVER (
             PARTITION BY bill_month
             ORDER BY total_quantity ASC, item_name
         ) AS least_rank

@@ -118,7 +118,7 @@ ranked AS (
         cid,
         clinic_name,
         ROUND(profit, 2) AS profit,
-        ROW_NUMBER() OVER (
+        DENSE_RANK() OVER (
             PARTITION BY city
             ORDER BY profit DESC, clinic_name
         ) AS rn
@@ -165,7 +165,7 @@ ranked AS (
         cid,
         clinic_name,
         ROUND(profit, 2) AS profit,
-        ROW_NUMBER() OVER (
+        DENSE_RANK() OVER (
             PARTITION BY state
             ORDER BY profit ASC, clinic_name
         ) AS rn
